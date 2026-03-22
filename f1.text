@@ -3,5 +3,6 @@
 \author{Midhun Manesh}
 \date{\today}
 \begin{document}
-Hello
+\maketitle
+Hello World
 \end{document}
