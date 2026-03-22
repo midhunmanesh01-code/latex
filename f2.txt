@@ -1,7 +1,0 @@
-\documentclass[12pt,letterpaper]{article}
-\title{First Latex Doc}
-\author{Midhun Manesh}
-\date{\today}
-\begin{document}
-\maketitle
-\end{document}
